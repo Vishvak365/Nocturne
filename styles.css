@@ -142,7 +142,7 @@ main {
 .strip img {
   display: block;
   width: 100%;
-  min-width: 640px;
+  min-width: 1320px;
   border-radius: var(--radius);
   border: 1px solid var(--divider);
 }
@@ -371,7 +371,7 @@ footer.site a:hover {
   .card li {
     margin: 8px 0;
   }
-  /* The strip is six bridged panels: let it scroll sideways at a legible
+  /* The strip is nine panels: let it scroll sideways at a legible
      size instead of squeezing it to thumbnail size. */
   .strip {
     margin: 28px -16px 0;
@@ -379,7 +379,7 @@ footer.site a:hover {
     scroll-snap-type: x proximity;
   }
   .strip img {
-    width: 880px;
+    width: 1320px;
     max-width: none;
     min-width: 0;
   }

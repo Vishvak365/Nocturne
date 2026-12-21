@@ -17,5 +17,5 @@ Static HTML and CSS, no build step or framework.
 
 ## Keeping this in sync with the app
 
-Refreshed for 1.1.0 (October 2026). The Privacy Policy should stay accurate to what the app actually does. If
+Refreshed for 1.4.0 (December 2026). The Privacy Policy should stay accurate to what the app actually does. If
 its data handling ever changes, `privacy.html` needs the matching update.
